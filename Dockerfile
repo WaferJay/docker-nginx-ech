@@ -2,8 +2,8 @@ FROM alpine:3.23
 
 LABEL maintainer="WaferJay <https://github.com/WaferJay>"
 
-ENV OPENSSL_VERSION=4.0.1
-ENV NGINX_VERSION=1.31.3
+ENV OPENSSL_VERSION=4.1.1
+ENV NGINX_VERSION=1.31.11
 
 RUN tmpDir=$(mktemp -d) \
     && cd $tmpDir \
